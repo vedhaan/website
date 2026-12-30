@@ -53,11 +53,35 @@ export type TeamMember = {
 
 // Empty array hides the Team section.
 export const team: TeamMember[] = [
-  { name: "Sample Person One", role: "Role", bio: "Short sample line." },
-  { name: "Sample Person Two", role: "Role", bio: "Short sample line." },
-  { name: "Sample Person Three", role: "Role", bio: "Short sample line." },
-  { name: "Sample Person Four", role: "Role", bio: "Short sample line." },
-];  
+  {
+    name: "Hemant Lakum",
+    role: "Web Developer",
+    photo: "/team/sir.png",
+    bio: "Leads company operations and team management, while overseeing Shopify development and SEO strategies.",
+    // linkedin: "https://www.linkedin.com/in/their-profile",
+  },
+  {
+    name: "Ajaysinh Bhatti",
+    role: "Frontend Developer",
+    bio: "Specializes in frontend development, creating responsive, user-friendly, and visually engaging web interfaces.",
+    photo: "/team/ajay.png",
+    // linkedin: "https://www.linkedin.com/in/their-profile",
+  },
+  {
+    name: "Nihal Joshi",
+    role: "Backend Developer",
+    bio: "Leads backend development, building scalable web applications, CRM and ERP systems, and AI-powered solutions and automations.",
+    photo: "/team/nihal.png",
+    // linkedin: "https://www.linkedin.com/in/their-profile",
+  },
+  {
+    name: "Hardik Joshi",
+    role: "SEO Expert",
+    bio: "Specializes in SEO strategies, improving website visibility, search engine rankings, and organic traffic.",
+    photo: "/team/hardikjoshi.png",
+    // linkedin: "https://www.linkedin.com/in/their-profile",
+  },
+];
 
 export type Founder = {
   name: string;
@@ -72,7 +96,7 @@ export type Founder = {
 export const founder: Founder = {
   name: "Stuti Pandya",
   role: "Founder",
-  photo: "/team/stuti-pandya.webp",
+  photo: "/team/stuti-mam.png",
   intro:
     "Founder of Vedhaan Technology, an IT company based in Bhavnagar, Gujarat.",
   note: [],
