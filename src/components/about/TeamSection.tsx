@@ -48,9 +48,9 @@ export default function TeamSection() {
               className="lg:[&:nth-child(even)]:mt-10"
             >
               <article className="group">
-                <div
-                  className={`relative aspect-[4/5] overflow-hidden rounded-3xl border-2 border-vedcream bg-vedcreamdeep transition-transform duration-300 group-hover:-translate-y-2 group-hover:-rotate-1 [&_img]:grayscale [&_img]:transition-[filter] [&_img]:duration-500 group-hover:[&_img]:grayscale-0 ${shadows[i % shadows.length]}`}
-                >
+                  <div
+                    className={`relative aspect-[4/5] overflow-hidden rounded-3xl border-2 border-vedcream bg-vedcreamdeep transition-transform duration-300 group-hover:-translate-y-2 group-hover:-rotate-1 ${shadows[i % shadows.length]}`}
+                  >
                   {m.photo ? (
                     <ProjectImage
                       src={m.photo}

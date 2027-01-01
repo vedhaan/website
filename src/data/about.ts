@@ -14,9 +14,9 @@ export type Milestone = { year: string; title: string; text: string };
 // Real years and events only. Empty array hides the timeline.
 // Example: { year: "2021", title: "Vedhaan Technology starts", text: "..." },
 export const milestones: Milestone[] = [
-  { year: "2020", title: "Sample milestone one", text: "Sample description for previewing." },
-  { year: "2022", title: "Sample milestone two", text: "Sample description for previewing." },
-  { year: "2024", title: "Sample milestone three", text: "Sample description for previewing." },
+  // { year: "2020", title: "Sample milestone one", text: "Sample description for previewing." },
+  // { year: "2022", title: "Sample milestone two", text: "Sample description for previewing." },
+  // { year: "2024", title: "Sample milestone three", text: "Sample description for previewing." },
 ];
 
 // Extra real numbers shown next to "5+ years" and "30+ projects".
@@ -54,8 +54,8 @@ export type TeamMember = {
 // Empty array hides the Team section.
 export const team: TeamMember[] = [
   {
-    name: "Hemant Lakum",
-    role: "Web Developer",
+    name: "Hemant Kumar",
+    role: "Cheif Operational Officer",
     photo: "/team/sir.png",
     bio: "Leads company operations and team management, while overseeing Shopify development and SEO strategies.",
     // linkedin: "https://www.linkedin.com/in/their-profile",
